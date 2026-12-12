@@ -23,6 +23,12 @@ The nuclear-analysis metrics and PDAC prediction scores are available in Zenodo:
 
 https://doi.org/10.5281/zenodo.25111271
 
+## Code availability
+
+Version v1.0.0 of this repository is archived in Zenodo:
+
+https://doi.org/10.5281/zenodo.25113606
+
 ## License
 
 MIT License.
